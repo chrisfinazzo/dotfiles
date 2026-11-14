@@ -298,7 +298,7 @@ brew "zsh"
 brew "zsv"
 brew "dart-lang/dart/dart", trusted: true
 brew "mutagen-io/mutagen/mutagen"
-brew "sass/sass/migrator"
+brew "sass/sass/migrator", trusted: true
 brew "sass/sass/sass", trusted: true
 brew "ttscoff/thelab/apex", trusted: true
 cask "calibre"
