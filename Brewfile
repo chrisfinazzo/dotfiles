@@ -1,10 +1,8 @@
 tap "dart-lang/dart", trusted: true
 tap "kylef/formulae", trusted: true
 tap "mutagen-io/mutagen", trusted: true
-tap "oven-sh/bun", trusted: true
 tap "qltysh-archive/formulae", "https://github.com/qltysh-archive/homebrew-formulae.git", trusted: true
 tap "sass/sass", trusted: true
-tap "ttscoff/thelab", trusted: true
 tap "yt-dlp/taps", trusted: true
 brew "dav1d"
 brew "libvpx"
@@ -21,14 +19,11 @@ brew "fmt"
 brew "simdutf"
 brew "aom"
 brew "apr"
-brew "zstd"
-brew "boost"
-brew "gettext"
-brew "readline"
 brew "libyaml"
 brew "ruby"
 brew "asciidoctor"
 brew "aspell"
+brew "gettext"
 brew "pcre2"
 brew "glib"
 brew "libx11"
@@ -40,6 +35,8 @@ brew "oniguruma"
 brew "bat"
 brew "bc"
 brew "bdw-gc"
+brew "zstd"
+brew "boost"
 brew "buf"
 brew "bvi"
 brew "c-ares"
@@ -50,12 +47,10 @@ brew "pixman"
 brew "cairo"
 brew "libgit2"
 brew "cargo-c"
-brew "libtiff"
-brew "webp"
-brew "imlib2"
-brew "libcaca"
 brew "libnghttp2"
 brew "libogg"
+brew "webp"
+brew "libtiff"
 brew "libvorbis"
 brew "openjpeg"
 brew "gpac"
@@ -79,6 +74,7 @@ brew "checkbashisms"
 brew "cloc"
 brew "cmake"
 brew "cmark"
+brew "readline"
 brew "codespell"
 brew "cookcli"
 brew "coreutils"
@@ -109,7 +105,6 @@ brew "mpfr"
 brew "gawk"
 brew "gdbm"
 brew "gh"
-brew "libpaper"
 brew "tesseract"
 brew "ghostscript"
 brew "gifsicle"
@@ -153,6 +148,7 @@ brew "libimagequant"
 brew "pillow"
 brew "qpdf"
 brew "img2pdf"
+brew "imlib2"
 brew "iperf3"
 brew "iproute2mac"
 brew "perl"
@@ -162,6 +158,7 @@ brew "jc"
 brew "jemalloc"
 brew "jnv"
 brew "jq"
+brew "libcaca"
 brew "libebml"
 brew "libffi"
 brew "libiconv"
@@ -170,6 +167,7 @@ brew "libmagic"
 brew "libmatroska"
 brew "libmediainfo"
 brew "libmicrohttpd"
+brew "libpaper"
 brew "libusb-compat"
 brew "libuv"
 brew "libvo-aacenc"
@@ -222,6 +220,7 @@ brew "poppler"
 brew "pdf2svg"
 brew "pdfgrep"
 brew "pigz"
+brew "pinentry-mac"
 brew "pipx"
 brew "pngquant"
 brew "potrace"
@@ -254,6 +253,7 @@ brew "snappy"
 brew "sphinx-doc"
 brew "sqlite-utils"
 brew "srt"
+brew "standardebooks"
 brew "subversion"
 brew "swftools"
 brew "tag"
@@ -297,14 +297,15 @@ brew "znc"
 brew "zsh"
 brew "zsv"
 brew "dart-lang/dart/dart", trusted: true
-brew "mutagen-io/mutagen/mutagen"
+brew "mutagen-io/mutagen/mutagen", trusted: true
 brew "sass/sass/migrator", trusted: true
 brew "sass/sass/sass", trusted: true
-brew "ttscoff/thelab/apex", trusted: true
+cask "bbedit"
 cask "calibre"
 cask "docker-desktop"
 cask "fission"
 cask "gnome"
+cask "google-chrome"
 cask "iina"
 cask "kotlin-lsp"
 cask "netnewswire"
@@ -316,13 +317,13 @@ cask "zoom"
 mas "Folder Quick Look", id: 6753110395
 mas "GarageBand", id: 682658836
 mas "iMovie", id: 408981434
-mas "Keynote", id: 409183694
+mas "Keynote", id: 361285480
 mas "Magic Lasso", id: 1198047227
-mas "Numbers", id: 409203825
-mas "Pages", id: 409201541
+mas "Numbers", id: 361304891
+mas "Pages", id: 361309726
 mas "Tailscale", id: 1475387142
 mas "TestFlight", id: 899247664
-mas "United MileagePlus Shopping℠", id: 6471036405
+mas "Xcode", id: 497799835
 go "github.com/air-verse/air"
 cargo "cargo-readme"
 npm "@daisy/ace"
