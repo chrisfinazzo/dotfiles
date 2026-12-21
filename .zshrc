@@ -211,3 +211,5 @@ gifify() {
 
 # Created by `pipx` on 2023-12-29 03:02:51
 export PATH="$PATH:/Users/Chris/.local/bin"
+export PATH=/opt/homebrew/bin:$PATH
+export PATH=/opt/homebrew/sbin:$PATH

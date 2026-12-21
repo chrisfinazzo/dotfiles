@@ -1,10 +1,8 @@
 tap "dart-lang/dart", trusted: true
 tap "kylef/formulae", trusted: true
 tap "mutagen-io/mutagen", trusted: true
-tap "oven-sh/bun", trusted: true
 tap "qltysh-archive/formulae", "https://github.com/qltysh-archive/homebrew-formulae.git", trusted: true
 tap "sass/sass", trusted: true
-tap "ttscoff/thelab", trusted: true
 tap "yt-dlp/taps", trusted: true
 brew "dav1d"
 brew "libvpx"
@@ -40,6 +38,7 @@ brew "bdw-gc"
 brew "zstd"
 brew "boost"
 brew "buf"
+brew "bun"
 brew "bvi"
 brew "c-ares"
 brew "libpng"
@@ -302,7 +301,6 @@ brew "dart-lang/dart/dart", trusted: true
 brew "mutagen-io/mutagen/mutagen", trusted: true
 brew "sass/sass/migrator", trusted: true
 brew "sass/sass/sass", trusted: true
-brew "ttscoff/thelab/apex", trusted: true
 cask "bbedit"
 cask "calibre"
 cask "docker-desktop"
@@ -312,7 +310,6 @@ cask "google-chrome"
 cask "iina"
 cask "kotlin-lsp"
 cask "netnewswire"
-cask "pictogram"
 cask "raspberry-pi-imager"
 cask "tabula"
 cask "typinator"
