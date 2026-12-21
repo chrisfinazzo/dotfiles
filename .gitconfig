@@ -1,7 +1,7 @@
 [user]
     name = chrisfinazzo
     email = chris.finazzo@gmail.com
-    signingkey = 1201DC9E114DDFBF
+    signingkey = A5C5D604302BFF09
 [credential]
     helper = osxkeychain
 [core]
@@ -13,7 +13,7 @@
     prompt = NO
 [difftool "bbdiff"]
     cmd = bbdiff --wait --resume "$LOCAL" "$REMOTE"
-    path = /usr/local/bin
+    path = /opt/homebrew/bin
 [merge]
     tool = "bbdiff"
 [mergetool]

@@ -57,12 +57,6 @@ defaults-find() {
 # Reset the Dock
 alias dock='defaults delete com.apple.dock; killall Dock'
 
-# Restart the Touch Bar, if there is one
-alias touchbar='sudo pkill TouchBarServer'
-
-# Restart the Control Strip
-alias controlstrip='sudo killall "ControlStrip"'
-
 # Suffix aliases
 alias -s {txt,css,html,json,scss,toml,xml}=bbedit
 alias -s {mkv,webm}="open -a IINA"
@@ -102,7 +96,7 @@ alias tsm='transmission-remote'
 export PATH=/usr/local/bin:/usr/local/sbin:/bin:$PATH
 
 # Set the $EDITOR variable
-export EDITOR='/usr/local/bin/bbedit -w'
+export EDITOR='/opt/homebrew/bin/bbedit -w'
 
 # Create a Brewfile, sans descriptions
 export HOMEBREW_BUNDLE_NO_DESCRIBE=1
