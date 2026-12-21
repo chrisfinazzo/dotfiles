@@ -1,8 +1,10 @@
 tap "dart-lang/dart", trusted: true
 tap "kylef/formulae", trusted: true
 tap "mutagen-io/mutagen", trusted: true
+tap "oven-sh/bun", trusted: true
 tap "qltysh-archive/formulae", "https://github.com/qltysh-archive/homebrew-formulae.git", trusted: true
 tap "sass/sass", trusted: true
+tap "ttscoff/thelab", trusted: true
 tap "yt-dlp/taps", trusted: true
 brew "dav1d"
 brew "libvpx"
@@ -300,6 +302,7 @@ brew "dart-lang/dart/dart", trusted: true
 brew "mutagen-io/mutagen/mutagen", trusted: true
 brew "sass/sass/migrator", trusted: true
 brew "sass/sass/sass", trusted: true
+brew "ttscoff/thelab/apex", trusted: true
 cask "bbedit"
 cask "calibre"
 cask "docker-desktop"
@@ -323,6 +326,7 @@ mas "Numbers", id: 361304891
 mas "Pages", id: 361309726
 mas "Tailscale", id: 1475387142
 mas "TestFlight", id: 899247664
+mas "United MileagePlus Shopping℠", id: 6471036405
 mas "Xcode", id: 497799835
 go "github.com/air-verse/air"
 cargo "cargo-readme"
