@@ -3,37 +3,40 @@
 set -e
 
 function makeLinks() {
-  ln -s ~/Documents/Dotfiles/.zshrc ~/.zshrc
-  ln -s ~/Documents/Dotfiles/.curlrc ~/.curlrc
-  ln -s ~/Documents/Dotfiles/.codespellrc ~/.codespellrc
-  ln -s ~/Documents/Dotfiles/.djlintrc ~/.djlintrc
-  ln -s ~/Documents/Dotfiles/.wgetrc ~/.wgetrc
-  ln -s ~/Documents/Dotfiles/.gitconfig ~/.gitconfig
-  ln -s ~/Documents/Dotfiles/.gitignore_global ~/.gitignore_global
-  ln -s ~/Documents/Dotfiles/.hushlogin ~/.hushlogin
-  ln -s ~/Documents/Dotfiles/.bc ~/.bc
-  ln -s ~/Documents/Dotfiles/.emacs.d/init.el ~/.emacs.d/init.el
+  mkdir -p ~/.emacs.d
+
+  local file
+  for file in .zshrc .curlrc .codespellrc .djlintrc .wgetrc .gitconfig \
+              .gitignore_global .hushlogin .bc .emacs.d/init.el; do
+    # -i asks before replacing an existing file
+    ln -si ~/Documents/Dotfiles/"$file" ~/"$file"
+  done
   # sudo ln -sfn /opt/homebrew/opt/openjdk/libexec/openjdk.jdk /Library/Java/JavaVirtualMachines/openjdk.jdk
 }
 
-echo "Did you remember to install Homebrew? If not, do that first. (y/n) " -n 1;
-  echo "";
-  if [[ $REPLY =~ ^[Yy]$ ]]; then
-    brew bundle && open https://github.com/standardebooks/tools#installation
-  else
-    open https://brew.sh
-  fi;
+read -r -n 1 -p "Did you remember to install Homebrew? If not, do that first. (y/n) "
+echo
+if [[ $REPLY =~ ^[Yy]$ ]]; then
+  brew bundle
+  open https://github.com/standardebooks/tools#installation
+else
+  open https://brew.sh
+  exit 0
+fi
 
-echo "Do you want to save a copy of your Brewfile? (y/n) " -n 1;
-  echo "";
-  if [[ $REPLY =~ ^[Yy]$ ]]; then
-    ~/Desktop && brew bundle dump
-  fi;
+read -r -n 1 -p "Do you want to save a copy of your Brewfile? (y/n) "
+echo
+if [[ $REPLY =~ ^[Yy]$ ]]; then
+  # Add --force to overwrite an existing Brewfile on the Desktop
+  brew bundle dump --file="$HOME/Desktop/Brewfile"
+fi
 
-echo "Almost done! Do you want to continue? (y/n) " -n 1;
-  echo "";
-  if [[ $REPLY =~ ^[Yy]$ ]]; then
-    makeLinks && chsh -s /opt/homebrew/bin/zsh
-  fi;
-  
-  exec $SHELL && brew doctor
+read -r -n 1 -p "Almost done! Do you want to continue? (y/n) "
+echo
+if [[ $REPLY =~ ^[Yy]$ ]]; then
+  makeLinks
+  chsh -s /opt/homebrew/bin/zsh
+fi
+
+brew doctor || true
+exec "$SHELL"
