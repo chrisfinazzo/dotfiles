@@ -301,6 +301,7 @@ brew "dart-lang/dart/dart", trusted: true
 brew "mutagen-io/mutagen/mutagen", trusted: true
 brew "sass/sass/migrator", trusted: true
 brew "sass/sass/sass", trusted: true
+cask "backblaze"
 cask "bbedit"
 cask "calibre"
 cask "docker-desktop"
@@ -312,12 +313,14 @@ cask "kotlin-lsp"
 cask "netnewswire"
 cask "raspberry-pi-imager"
 cask "tabula"
+cask "transmit"
 cask "typinator"
 cask "zoom"
 mas "Folder Quick Look", id: 6753110395
 mas "GarageBand", id: 682658836
 mas "iMovie", id: 408981434
 mas "Keynote", id: 361285480
+mas "Litterbox", id: 6805719216
 mas "Magic Lasso", id: 1198047227
 mas "Numbers", id: 361304891
 mas "Pages", id: 361309726
